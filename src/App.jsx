@@ -1,9 +1,19 @@
 import React from 'react'
+import Navbar from './components/Navbar'
+import {ScrollTrigger,SplitText} from 'gsap/all'
+import gsap from 'gsap'
+import Hero from './components/Hero'
+
+gsap.registerPlugin(ScrollTrigger,SplitText)
+
+
 
 const App = () => {
   return (
-    <div className='text-red-400'>
-      hello
+    <div >
+      <Navbar/>
+      <Hero/>
+      <div className='h-dvh bg-black'></div>
     </div>
   )
 }

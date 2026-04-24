@@ -112,6 +112,7 @@ const Hero = () => {
      <video
   ref={videoRef}
   muted
+// autoPlay
   playsInline
   preload="auto"
   src="/videos/output.mp4"

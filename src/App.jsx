@@ -3,6 +3,8 @@ import Navbar from './components/Navbar'
 import {ScrollTrigger,SplitText} from 'gsap/all'
 import gsap from 'gsap'
 import Hero from './components/Hero'
+import Cocktails from './components/Cocktails'
+import Menu from './components/Menu'
 
 gsap.registerPlugin(ScrollTrigger,SplitText)
 
@@ -13,7 +15,8 @@ const App = () => {
     <div >
       <Navbar/>
       <Hero/>
-      <div className='h-dvh bg-black'></div>
+      <Cocktails/>
+      <Menu/>
     </div>
   )
 }
